@@ -16,6 +16,7 @@ Digital Business Management student (B.Sc., 5th semester) at **Pforzheim Univers
 | Project | What it is | Tech |
 |---|---|---|
 | [FixMyCity AI](https://github.com/BlackuDFG/fixmycity-ai) | Hackathon app (team of 7): AI-assisted damage reporting for cities. My part: damage categories, duplicate detection, prioritisation formula | Python, Streamlit, Gemini API, SQLite |
+| Mondial goes Pforzheim | Extension of the Mondial database with a Pforzheim section: streets, rivers, museums, educational institutions | PostgreSQL, SQL, Python |
 
 ## Certificates
 
